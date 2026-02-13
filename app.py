@@ -1,7 +1,3 @@
-# AI Expense Categorizer - Made by [Your Name]
-# Entry-level ML project for E2M Solutions assessment
-# Uses Streamlit + Groq LLM + Pandas for expense categorization
-
 import streamlit as st
 import pandas as pd
 import numpy as np
@@ -22,7 +18,7 @@ categories_list = [
     'Bank Fees', 'Uncategorized'
 ]
 
-# LLM prompt - tell AI what to do with each expense
+# LLM prompt - tell AI what to do with expense
 llm_prompt = """
 Classify this expense into ONE category from: {cat_list}
 Description: "{desc}"
